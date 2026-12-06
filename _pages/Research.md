@@ -12,11 +12,11 @@ header:
 
 ## Research Interest
 
-My interest is on the mathematical analysis of PDEs and applied mathematics, including fluid models, interfacial change and free boundary problems, low-regularity structure-preserving numerical methods, mathematical biology, and machine-learning based PDE solvers. This is my [research statement.](/file/research_statement.pdf)
+My interest is on the mathematical analysis of PDEs and applied mathematics, including fluid models, interfacial change and free boundary problems, low-regularity structure-preserving numerical methods, mathematical biology, machine-learning based PDE solvers, and statistical physics. This is my [research statement.](/file/research_statement.pdf)
 
 ## Research highlights
 
-Four representative lines of work. The full publication and preprint list below is unchanged.
+Five representative lines of work. The full publication and preprint list is below.
 
 ### 1. Well-posedness
 
@@ -34,8 +34,10 @@ $$
 - Related analysis also includes equivalent formulations of Helmholtz equations and localization ([Comm. Contemp. Math. 2023](/file/paper/CLY22.pdf); [J. Differ. Equ. 2024](/file/paper/CLY24.pdf)).
 
 <p>
+<div class="artifact-image-grid">
 <img src="/images/research/wave-t20.jpg" alt="Klein-Gordon-wave field at t=20" style="width:48%; height:auto;">
 <img src="/images/research/wave-t9.jpg" alt="Klein-Gordon-wave field at t=9" style="width:48%; height:auto;">
+</div>
 </p>
 
 *Wave–Klein–Gordon fields at two times (t = 20 and t = 9).*
@@ -50,8 +52,10 @@ $$
 - **Crystal growth.** Related interface work includes a Sinc-type molecular beam epitaxy model ([arXiv:2106.16193](https://arxiv.org/abs/2106.16193)).
 
 <p>
+<div class="artifact-image-grid">
 <img src="/images/research/allen-cahn.png" alt="Allen-Cahn evolution at t=0.1, 1, 5, 10" style="width:48%; height:auto;">
 <img src="/images/research/cahn-hilliard.png" alt="Cahn-Hilliard evolution at t=0.1, 5, 10, 20" style="width:48%; height:auto;">
+</div>
 </p>
 
 *Allen–Cahn (left) and Cahn–Hilliard (right): small components disappear or merge as time evolves.*
@@ -87,6 +91,9 @@ $$
 </p>
 *Relative error of the deep truncated FBSDE solver versus training iterations.*
 
+### 5. Statistical physics
+
+- **Epstein zeta minimizers.** Among three-dimensional lattices of fixed density, the body-centred cubic lattice uniquely minimizes the Epstein zeta function for 0 < s < 3/4, and the face-centred cubic lattice for 3/4 < s < 3/2; both, and only these two, minimize at the self-dual point s = 3/4. This is the renormalized range of the Sarnak–Strömbergsson conjecture, including the Coulomb case ([arXiv:2612.01679](https://arxiv.org/abs/2612.01679)).
 
 ## Publications and preprints (by year)
 
@@ -121,10 +128,7 @@ $$
 9. Deep Truncated FBSDE Method: A Robust Solver for High-Dimensional Nonlinear PDEs and Fully Coupled FBSDEs, joint with Y. Li and W. Xiong, preprint [arXiv:2609.39616](https://arxiv.org/abs/2609.39616).
 10. Global Effective Approximation for a Wave--Klein--Gordon System with Prepared Data, [submitted](/file/preprint/V90_APDE_revised.pdf).
 11. A Good-Vorticity Low-Regularity Integrator for the Inviscid Oldroyd--B System with Stress Diffusion, joint with Z. Luo, Z. Yang and C. Yuan, preprint [arXiv:2610.41250](https://arxiv.org/abs/2610.41250).
- 
-
-
-
+12. Body-centred cubic and face-centred cubic lattices as minimizers of the three-dimensional Epstein zeta function, joint with Z. Qiu, H. Hao and J. Liu, preprint [arXiv:2612.01679](https://arxiv.org/abs/2612.01679).
 
 ## Academic activities
 #### conferences and talks 
@@ -169,23 +173,19 @@ $$
 
 + SIAM Conference on Applications of Dynamical Systems （报告） @ Snowbird, UT, US                        2019/05
 
-
-
 #### visiting
 
-* South China University of Technology, Guangzhou, China
-  2023/06-2023/07
+* South China University of Technology, Guangzhou, China                                         2023/06-2023/07
 
-* SUSTech, Shenzhen, China                                                                                         2021/10-2022/01
+* SUSTech, Shenzhen, China                                                                        2021/10-2022/01
 
-* SUSTech, Shenzhen, China                                                                                         2021/02-2021/04
+* SUSTech, Shenzhen, China                                                                        2021/02-2021/04
 
-* Tianjin University, Tianjin, China                                                                                2019/06-2019/07
+* Tianjin University, Tianjin, China                                                              2019/06-2019/07
 
-* SUSTech, Shenzhen, China                                                                                                         2018/07
+* SUSTech, Shenzhen, China                                                                        2018/07
 
-* Michigan State University, East Lansing, US                                                                            2018/04
-
+* Michigan State University, East Lansing, US                                                     2018/04
 
 ## Academic Service
 I have refereed articles for publications in
@@ -219,4 +219,5 @@ I have refereed articles for publications in
 I am looking to recruit graduate students for three projects
 + numerical analysis of methods for capturing phase change
 + analysis and computation of fluid models
++ statistical physics and mathematical biology
 + some aspects of machine learning using neural ODEs, deepBSDE and others.
