@@ -119,7 +119,7 @@ $$
 7. Global well-posedness and uniform-in-time vanishing damping limit for the inviscid Oldroyd-B model, joint with Z. Luo, Z. Yang and C. Yuan, preprint [arXiv:2410.09340](https://arxiv.org/abs/2410.09340).
 8. Nonlinear Stability of Nonconstant Steady States in Chemotaxis--Consumption Systems with General Motility, joint with X. Lai and X. Song, preprint [arXiv:2609.34202](https://arxiv.org/abs/2609.34202).
 9. Deep Truncated FBSDE Method: A Robust Solver for High-Dimensional Nonlinear PDEs and Fully Coupled FBSDEs, joint with Y. Li and W. Xiong, preprint [arXiv:2609.39616](https://arxiv.org/abs/2609.39616).
-10. Global Effective Approximation and Scattering for a Wave--Klein--Gordon System, submitted.
+10. Global Effective Approximation for a Wave--Klein--Gordon System with Prepared Data, [submitted](/file/preprint/V90_APDE_revised.pdf).
 11. A Good-Vorticity Low-Regularity Integrator for the Inviscid Oldroyd--B System with Stress Diffusion, joint with Z. Luo, Z. Yang and C. Yuan, preprint [arXiv:2610.41250](https://arxiv.org/abs/2610.41250).
  
 
