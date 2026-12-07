@@ -93,7 +93,14 @@ $$
 
 ### 5. Statistical physics
 
+<p>
+<img src="/images/research/epstein-minimizers.png" alt="BCC and FCC as minimizers of the Epstein zeta function" style="width:72%; height:auto;">
+</p>
+
+*Global minimizers among three-dimensional lattices of fixed density. BCC is lower for s < 3/4 and FCC is lower for s > 3/4; the two energies meet at s = 3/4.*
+
 - **Epstein zeta minimizers.** Among three-dimensional lattices of fixed density, the body-centred cubic lattice uniquely minimizes the Epstein zeta function for 0 < s < 3/4, and the face-centred cubic lattice for 3/4 < s < 3/2; both, and only these two, minimize at the self-dual point s = 3/4. This is the renormalized range of the Sarnak–Strömbergsson conjecture, including the Coulomb case ([arXiv:2612.01679](https://arxiv.org/abs/2612.01679)).
+
 
 ## Publications and preprints (by year)
 
