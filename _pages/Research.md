@@ -181,19 +181,6 @@ $$
 
 + SIAM Conference on Applications of Dynamical Systems （报告） @ Snowbird, UT, US                        2019/05
 
-#### visiting
-
-* South China University of Technology, Guangzhou, China                                         2023/06-2023/07
-
-* SUSTech, Shenzhen, China                                                                        2021/10-2022/01
-
-* SUSTech, Shenzhen, China                                                                        2021/02-2021/04
-
-* Tianjin University, Tianjin, China                                                              2019/06-2019/07
-
-* SUSTech, Shenzhen, China                                                                        2018/07
-
-* Michigan State University, East Lansing, US                                                     2018/04
 
 ## Academic Service
 I have refereed articles for publications in
