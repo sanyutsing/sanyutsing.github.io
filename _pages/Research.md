@@ -119,7 +119,7 @@ $$
 10. Energy stable semi-implicit schemes for the 2D Allen-Cahn and fractional Cahn-Hilliard equations, IMA. J. Numer. Anal, 46(2):758--794, 2026. [pdf](/file/paper/C25.pdf)
 11. Second order energy stable semi-implicit schemes for the 2D Allen-Cahn equation, BIT Numer. Math., 65(26): 26, 2025. [pdf](/file/paper/C25b.pdf)
 12. Stability and convergence of an iterative low-regularity method for the Cahn-Hilliard equation, joint with Z. Luo and S. Wang, to appear in J. Diff. Eq. [pdf](/file/paper/CLW26.pdf)
-13. Optimal error estimates of a low-regularity integrator for the SQG equations under endpoint regularity, joint with Z. Luo and S. Wang, to appear in IMA. J. Numer. Anal. [pdf](/file/paper/SQG_final.pdf)
+13. Optimal error estimates of a low-regularity integrator for the SQG equations under endpoint regularity, joint with Z. Luo and S. Wang, to appear in IMA. J. Numer. Anal. [pdf](/file/paper/CLW26b.pdf)
 14. The vanishing viscosity limit of the surface quasi-geostrophic equations in borderline Besov spaces: Rates and same topology convergence, joint with Z. Luo and S. Wang, to appear in Proc. Amer. Math. Soc. [pdf](/file/paper/SQG_PAMS.pdf)
 
 
