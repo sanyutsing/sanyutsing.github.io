@@ -141,11 +141,15 @@ $$
 ## Academic activities
 #### conferences and talks 
 
++ “偏微分方程中的能量级联、凸积分方法与不适定性”研讨会（组织：曲鹏、蔡圆、程新宇、任潇、燕无忧）@ Fudan University    2026/12
+
 + CSIAM 系统与控制数学2026年学术研讨会（分组报告）@ Shanghai, China                                          2026/11
 
 + SNSA 2026 （分组召集人） @ Guilin, Guangxi, China                                                      2026/07
 
-+ AIMS 2026 （分组报告人，分组召集人）@ Athens, Greece                                                      2026/07
++ AIMS 2026 （分组报告人，分组召集人）@ Athens, Greece                                                     2026/07
+ 
++ 第四届统计与数据科学联合会议（报告）@ Guiyang, Guizhou, China                                              2026/07
 
 + 2026年兰州大学计算数学前沿论坛 (报告）@ Lanzhou, Gansu, China                                              2026/04
 
