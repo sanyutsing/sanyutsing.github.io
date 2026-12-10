@@ -215,7 +215,7 @@ I have refereed articles for publications in
 #### [Past and current](/seminar/) 
 
 ## Opportunities for graduate students and postdoc fellows
-I am looking to recruit graduate students for three projects
+I am looking to recruit graduate students for the following projects
 + numerical analysis of methods for capturing phase change
 + analysis and computation of fluid models
 + statistical physics and mathematical biology
